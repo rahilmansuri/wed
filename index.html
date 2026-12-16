@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#3b2238">
-<title>Jashne Shadi Invitation</title>
+<meta name="theme-color" content="#1e5e3b">
+<title>Dawate Walima Invitation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rasa:wght@500;600;700&family=Pinyon+Script&family=Noto+Sans+Gujarati:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --plum: #3b2238; --plum-2: #5a3554; --gold: #b8935a; --gold-soft: #e9dcc4;
-    --paper: #f7f3ec; --card: #fffdf9; --ink: #1f2533; --muted: #7a6f6a; --line: #e4d9c8;
+    --plum: #1e5e3b; --plum-2: #2f7a50; --gold: #c9a36a; --gold-soft: #f1e6d2;
+    --paper: #f3eef5; --card: #fffdfd; --ink: #2a2230; --muted: #75697a; --line: #e2d8e6;
   }
-  /* Reception uses the card's sky-blue and brown instead of the wedding plum and gold. */
+  /* Wedding uses the Dawat Nama's green on lavender; reception uses its card's maroon, cream and gold. */
   body[data-event="reception"] {
-    --plum: #5b3a2a; --plum-2: #7a5442; --gold: #a07850; --gold-soft: #f3e7da;
-    --paper: #eef3f7; --card: #fff; --line: #d6e0e8; --muted: #6f7378;
+    --plum: #5e252f; --plum-2: #7c3541; --gold: #d9a93f; --gold-soft: #f6e6cf;
+    --paper: #f8f3ea; --card: #fffdf9; --line: #eadfce; --muted: #7a6c66;
   }
   body[data-event="wedding"] [data-for="reception"], body[data-event="reception"] [data-for="wedding"] { display: none !important; }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -37,8 +37,7 @@
     background: radial-gradient(circle at 12px 18px, var(--paper) 11px, transparent 12px) repeat-x;
     background-size: 24px 18px;
   }
-  body[data-event="reception"] header { background: linear-gradient(180deg, #c9dcec, #e6eff6); color: var(--plum); }
-  body[data-event="reception"] .couple { font: 400 clamp(44px, 13vw, 64px) 'Pinyon Script', serif; color: var(--plum); margin: 4px 0 0; }
+  body[data-event="reception"] .couple { font: 400 clamp(38px, 11vw, 58px) 'Pinyon Script', serif; color: var(--gold-soft); margin: 4px 0 0; }
   body[data-event="reception"] .eyebrow { font: 400 26px 'Pinyon Script', serif; }
   body[data-event="reception"] .date { font: 600 15px Rasa, serif; letter-spacing: .04em; }
   .eyebrow { font: 600 15px Rasa, serif; color: var(--gold); margin: 0; }
@@ -89,7 +88,7 @@
   }
   .chip strong { display: block; font: 700 17px Rasa, serif; color: var(--plum); }
   .chip small { color: var(--muted); font-size: 12px; }
-  .chip input:checked + span { border-color: var(--plum); background: #faf3f8; }
+  .chip input:checked + span { border-color: var(--plum); background: #f3f8f4; }
   .chip input:checked + span::before { background: var(--plum) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='%23e9dcc4' stroke-width='2'/%3E%3C/svg%3E") center/14px no-repeat; border-color: var(--plum); }
   .chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(184,147,90,.35); }
   .field.en input { font: 400 28px 'Pinyon Script', Rasa, serif; padding-top: 20px; padding-bottom: 4px; }
@@ -142,21 +141,21 @@
 <body data-event="wedding">
 <header>
   <div data-for="wedding">
-    <p class="eyebrow">જશ્ને શાદી</p>
-    <h1 class="couple">હુમાકૌશર<span class="amp">❦</span>સાઝ</h1>
-    <p class="date">૨૦ – ૨૧ નવેમ્બર ૨૦૨૬ · અમદાવાદ</p>
+    <p class="eyebrow">દાવતે વલીમા</p>
+    <h1 class="couple">મોહંમદમોઇન<span class="amp">❦</span>આરેફાબાનું</h1>
+    <p class="date">૩ જાન્યુઆરી ૨૦૨૭ · અમદાવાદ</p>
     <div class="ornament">✦ ✦ ✦</div>
   </div>
   <div data-for="reception">
-    <p class="eyebrow">Better Together</p>
-    <h1 class="couple">Huma &amp; Saaz</h1>
-    <p class="date">RECEPTION · 23 NOV 2026 · 7 PM</p>
+    <p class="eyebrow">Reception</p>
+    <h1 class="couple">Mohammad Moin &amp; Aarefabanu</h1>
+    <p class="date">SATURDAY · 2 JAN 2027 · 7 PM</p>
   </div>
 </header>
 
 <main>
   <div class="switch" role="tablist" aria-label="Event">
-    <button role="tab" data-event="wedding" aria-selected="true">જશ્ને શાદી</button>
+    <button role="tab" data-event="wedding" aria-selected="true">દાવતે વલીમા</button>
     <button role="tab" data-event="reception" class="rc" aria-selected="false">Reception</button>
   </div>
 
@@ -164,32 +163,18 @@
     <h2 class="step"><b>૧</b>મહેમાનનું નામ</h2>
     <div class="field">
       <input id="l1" autocomplete="off" placeholder="મનસુરી રાહિલ હાજી ઈલિયાસએહમદ">
-      <label for="l1">જનાબ,</label>
+      <label for="l1">મોહતરમ જનાબ</label>
     </div>
-    <div class="field">
-      <input id="l2" autocomplete="off" placeholder="સહકુટુંબ">
-      <label for="l2">લાઇન ૨ (વૈકલ્પિક)</label>
-    </div>
-    <div class="field">
-      <input id="l3" autocomplete="off" placeholder="શહેર / સરનામું">
-      <label for="l3">લાઇન ૩ (વૈકલ્પિક)</label>
-    </div>
-
-    <h2 class="step"><b>૨</b>આમંત્રણ</h2>
-    <div class="chips">
-      <label class="chip"><input type="checkbox" id="p3" checked><span><strong>આમ દાવત</strong><small>શુક્રવાર, ૨૦ નવે.</small></span></label>
-      <label class="chip"><input type="checkbox" id="p4" checked><span><strong>નિકાહ</strong><small>શનિવાર, ૨૧ નવે.</small></span></label>
-    </div>
-    <p class="hint">પસંદ કરેલા પેજ જ PDF માં આવશે.</p>
+    <p class="event-info"><b>દાવતે વલીમા</b> · રવિવાર, ૩ જાન્યુ. ૨૦૨૭, બપોરે ૧૨.૦૦ કલાકે<br>સાવન હોલ, અંબર ટાવરની સામે, સરખેજ રોડ, અમદાવાદ</p>
   </section>
 
   <section class="panel" data-for="reception">
     <h2 class="step"><b>1</b>Guest name</h2>
     <div class="field en">
       <input id="en" autocomplete="off" placeholder="Rahil Mansuri &amp; Family">
-      <label for="en">Printed below “Better Together”</label>
+      <label for="en">Printed below “Reception”</label>
     </div>
-    <p class="event-info"><b>Reception</b> · Monday, 23rd Nov 2026 at 7 PM<br>Alimento's Banquet, S.G. Highway, Ahmedabad</p>
+    <p class="event-info"><b>Reception</b> · Saturday, 2nd Jan 2027 at 7 PM<br>Artilla Inn, Opp. Town Hall, Ellisbridge, Ahmedabad</p>
   </section>
 
   <section>
@@ -217,16 +202,12 @@ const DOCS = ['invitation.pdf', 'reception.pdf'];
 // Every page that can go into the PDF: which event it belongs to, source doc + page index,
 // preview image, size in points, and (wedding only) the checkboxes that include it.
 const PAGES = [
-  { event: 'wedding', doc: 0, index: 0, src: 'page1.jpg', w: 612, h: 629.5, when: ['p3', 'p4'] },
-  { event: 'wedding', doc: 0, index: 1, src: 'page2.jpg', w: 612, h: 620.7, when: ['p3', 'p4'] },
-  { event: 'wedding', doc: 0, index: 2, src: 'page3.jpg', w: 612, h: 620.7, when: ['p3'] }, // આમ દાવત
-  { event: 'wedding', doc: 0, index: 3, src: 'page4.jpg', w: 612, h: 626.6, when: ['p4'] }, // નિકાહ
-  { event: 'reception', doc: 1, index: 0, src: 'reception.jpg', w: 1080, h: 1440 },
+  { event: 'wedding', doc: 0, index: 0, src: 'page1.jpg', w: 432, h: 648 },
+  { event: 'reception', doc: 1, index: 0, src: 'reception.jpg', w: 432, h: 648 },
 ];
-const TOGGLES = ['p3', 'p4'];
 const EVENTS = {
-  wedding: { file: 'Jashne-Shadi', title: 'જશ્ને શાદી', theme: '#3b2238' },
-  reception: { file: 'Reception', title: 'Huma & Saaz — Reception', theme: '#c9dcec' },
+  wedding: { file: 'Dawate-Walima', title: 'દાવતે વલીમા', theme: '#1e5e3b' },
+  reception: { file: 'Reception', title: 'Mohammad Moin & Aarefabanu — Reception', theme: '#5e252f' },
 };
 let mode = 'wedding';
 // Where each input is written: page (index into PAGES), input index, box left x and width,
@@ -237,21 +218,18 @@ let mode = 'wedding';
 // the printed line / dots so it highlights them rather than adding a second line.
 const RASA = { font: 'Rasa', weight: 700, align: 'left', pad: 6 };
 const SLOTS = [
-  { ...RASA, page: 0, input: 0, x: 198, w: 254, base: 351, size: 21, stroke: 0.7, underline: 4, ink: '#6b1430' },
-  { ...RASA, page: 0, input: 1, x: 199, w: 253, base: 383.5, size: 19, stroke: 0.7, underline: 4, ink: '#6b1430' },
-  { ...RASA, page: 0, input: 2, x: 200, w: 252, base: 415.5, size: 19, stroke: 0.7, underline: 4, ink: '#6b1430' },
-  // મોહતરમ જનાબ ........ — baseline matches the printed text, which sits on the dots.
-  { ...RASA, page: 1, input: 0, x: 124, w: 326, base: 215.5, size: 17, stroke: 0.6, underline: 1.8, ink: '#5c0f2a' },
-  // Reception: under "Better Together", centred on the card (cx) but pushed left when long so it
-  // stays clear of the "g" descender at x ≈ 668.
+  // મોહતરમ જનાબ ______ — the underline lands on the printed line (y 137.5).
+  { ...RASA, page: 0, input: 0, x: 154, w: 192, base: 135.4, size: 14, stroke: 0.5, underline: 2.1, ink: '#6b1430' },
+  // Reception: centred in the gap between "Reception" and "Together with their families",
+  // in the card's cream ink, inside the hanging lantern chains.
   // Gujarati text falls back to Rasa, which looks much larger, so it is scaled down.
-  { page: 4, input: 3, x: 175, w: 480, cx: 540, base: 239, size: 54, gujScale: 0.55, stroke: 1.4, underline: 7, ink: '#5a2a12',
+  { page: 1, input: 1, x: 96, w: 240, cx: 216, base: 140, size: 24, gujScale: 0.6, stroke: 0.5, underline: 4, ink: '#f6e3cf',
     font: '"Pinyon Script", Rasa', weight: 400, align: 'center', pad: 0 },
 ];
 const SCALE = 4;
 
 const $ = id => document.getElementById(id);
-const inputs = [$('l1'), $('l2'), $('l3'), $('en')];
+const inputs = [$('l1'), $('en')];
 const docBytes = [];
 
 // Text is drawn on a canvas so the browser shapes Gujarati correctly, then embedded as an image.
@@ -294,7 +272,7 @@ const slotTop = s => s.base - s.size * 1.5;
 function values() { return inputs.map(i => i.value.trim()); }
 function included() {
   return PAGES.map((p, i) => i)
-    .filter(i => PAGES[i].event === mode && (!PAGES[i].when || PAGES[i].when.some(id => $(id).checked)));
+    .filter(i => PAGES[i].event === mode);
 }
 
 function filledSlots() {
@@ -320,12 +298,12 @@ function drawPreview() {
       ctx.drawImage(s.canvas, s.x * r, slotTop(s) * r, s.w * r, s.canvas.height / SCALE * r);
     }
     const cap = document.createElement('figcaption');
-    cap.textContent = mode === 'wedding' ? `પેજ ${n + 1} / ${pages.length}` : 'Reception card';
+    cap.textContent = mode === 'wedding' ? 'દાવત નામા' : 'Reception card';
     fig.append(c, cap);
     $('pages').append(fig);
     $('dots').append(document.createElement('i'));
   });
-  $('count').textContent = mode === 'wedding' ? `${pages.length} પેજ` : '';
+  $('count').textContent = '';
   if (docBytes.length) $('download').disabled = $('share').disabled = !pages.length;
   updateDots();
 }
@@ -355,7 +333,7 @@ async function buildPdf() {
 }
 
 function fileName() {
-  const n = values()[mode === 'reception' ? 3 : 0].replace(/[\\/:*?"<>|]+/g, '').trim();
+  const n = values()[mode === 'reception' ? 1 : 0].replace(/[\\/:*?"<>|]+/g, '').trim();
   return `${EVENTS[mode].file}${n ? ' - ' + n : ''}.pdf`;
 }
 
@@ -405,19 +383,13 @@ $('share').onclick = () => withBusy(async () => {
 });
 
 inputs.forEach(i => i.addEventListener('input', drawPreview));
-TOGGLES.forEach(id => $(id).addEventListener('change', drawPreview));
 
 // Prefill from the URL.
-//   Wedding:   ?name=...&l2=...&l3=...&pages=3,4   (3 = આમ દાવત, 4 = નિકાહ)
+//   Wedding:   ?name=...
 //   Reception: ?event=reception&name=...
 const params = new URLSearchParams(location.search);
 mode = params.get('event') === 'reception' ? 'reception' : 'wedding';
-const keys = mode === 'reception' ? [null, null, null, 'name'] : ['name', 'l2', 'l3', null];
-keys.forEach((k, i) => { if (k && params.get(k)) inputs[i].value = params.get(k); });
-if (params.has('pages')) {
-  const want = params.get('pages').split(',');
-  TOGGLES.forEach(id => $(id).checked = want.includes(id.slice(1)));
-}
+if (params.get('name')) inputs[mode === 'reception' ? 1 : 0].value = params.get('name');
 
 (async () => {
   try {
